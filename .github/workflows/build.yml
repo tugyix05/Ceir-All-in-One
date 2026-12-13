@@ -1,3 +1,6 @@
+permissions:
+  contents: write
+
 name: Build Release APK
 
 on:
@@ -67,3 +70,11 @@ jobs:
           path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 30
+
+      - name: Upload to Release
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/release/*.apk ceir-all-in-one-v1.0.0.apk
+          gh release upload v1.0.0 ceir-all-in-one-v1.0.0.apk --clobber
