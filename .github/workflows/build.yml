@@ -76,5 +76,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp app/build/outputs/apk/release/*.apk ceir-all-in-one-v1.0.1.apk
-          gh release upload v1.0.1 ceir-all-in-one-v1.0.1.apk --clobber
+          cp app/build/outputs/apk/release/*.apk ceir-all-in-one-v1.0.2.apk
+          gh release upload v1.0.2 ceir-all-in-one-v1.0.2.apk --clobber
