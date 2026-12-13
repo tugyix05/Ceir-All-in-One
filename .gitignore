@@ -1,0 +1,8 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.jks
+*.p12
+!app/src/main/assets/*.apk
+!app/src/main/assets/*.zip
