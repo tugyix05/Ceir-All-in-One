@@ -42,7 +42,7 @@ class MainActivity : Activity() {
         })
         root.addView(card(
             "3. Extension",
-            "Kiwi ပွင့်လာမယ် → ⋮ → Extensions → Developer mode → Load zip → ceir-extension.zip ရွေး\nExtension က Kiwi ထဲ auto မဝင်ဘူး၊ Load zip ကိုယ်တိုင်နှိပ်ရမယ်။",
+            "Kiwi ပွင့်လာမယ် → ⋮ → Extensions → + (from .zip/.crx/.user.js) ဒီနေရာကိုနှိပ်၍ ext ထည့်ပါ → ceir-extension.zip ရွေး",
             "Kiwi ဖွင့်ပြီး ထည့်မယ်"
         ) { openExtension() })
 
@@ -170,7 +170,7 @@ class MainActivity : Activity() {
             if (launch != null) {
                 launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 startActivity(launch)
-                toast("Kiwi → ⋮ → Extensions → Load zip")
+                toast("Kiwi → ⋮ → Extensions → + (from .zip/.crx/.user.js) ဒီနေရာကိုနှိပ်၍ ext ထည့်ပါ")
             } else {
                 toast("Kiwi Browser အရင် install လုပ်ပါ")
             }
